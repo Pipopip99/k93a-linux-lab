@@ -1,0 +1,47 @@
+{
+  "catalog": {
+    "installs": "not yet",
+    "storage_read": "missing",
+    "storage_write": "missing",
+    "supported": true
+  },
+  "check": "matches_reviewed_sources",
+  "commits": {
+    "linux": "bc59d8bd70d7c45915b2dbb808e744bb31e0a77c",
+    "orchard": "f9caa5099469ef17d055673128cf7ab3a477e4e1",
+    "tools_main": "483d8562fbc8d4ed88f15bc8f47257e708bd3952"
+  },
+  "defconfig_builtin": [
+    "BLK_DEV_INITRD",
+    "BLK_DEV_NBD",
+    "USB_DWC2",
+    "USB_DWC2_PERIPHERAL",
+    "USB_CONFIGFS_ACM",
+    "USB_CONFIGFS_NCM",
+    "EXT4_FS",
+    "OVERLAY_FS",
+    "MTD_APPLE_H2FMI",
+    "MTD_APPLE_SFTL",
+    "LWVM_PARTITION"
+  ],
+  "hardware_test": false,
+  "install": "blocked",
+  "installer_review": {
+    "lines": [
+      279,
+      288
+    ],
+    "method": "manual_assessment_bound_to_exact_file",
+    "sha256": "6e9963ad75513816a39b02e1c7df818a68b998741844e1f69f053918442eed9d",
+    "source": "crates/flow/src/rules.rs"
+  },
+  "linux_dts_flash_signature": {
+    "k93a_with_includes": false,
+    "p105_control": true
+  },
+  "selection": "main",
+  "target": "iPad2,4 / K93aAP / 0x8942 / 0x06",
+  "unit_nand": "unverified",
+  "verified_git_blobs": 9,
+  "whole_ipad_arm32": false
+}

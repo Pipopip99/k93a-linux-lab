@@ -1,0 +1,65 @@
+{
+  "orchard": {
+    "github": "OrchardLinux/orchard",
+    "revision": "f9caa5099469ef17d055673128cf7ab3a477e4e1",
+    "files": {
+      "devices/k93a/device.toml": "360e06abc97cd0ae6207f5e5c3388a9a2a63ff74",
+      "docs/devices/k93a.md": "4945a2012abc4d7173ada24a9fcb66f89280f062"
+    },
+    "comparisons": [
+      {
+        "source": "v0.4.6",
+        "revision": "25dac8315e687edc95493d2b5fc77bf1673267d7",
+        "files": {
+          "devices/k93a/device.toml": "360e06abc97cd0ae6207f5e5c3388a9a2a63ff74",
+          "docs/devices/k93a.md": "4945a2012abc4d7173ada24a9fcb66f89280f062"
+        }
+      }
+    ]
+  },
+  "linux": {
+    "github": "OrchardLinux/linux",
+    "revision": "bc59d8bd70d7c45915b2dbb808e744bb31e0a77c",
+    "files": {
+      "arch/arm/boot/dts/apple/s5l8942x-k93a.dts": "aee0d7dcbe340e8b95521bac510dabd2b353f340",
+      "arch/arm/boot/dts/apple/s5l8942x.dtsi": "0483131a2a9523a94c788e571409240a29bdec3f",
+      "arch/arm/boot/dts/apple/apple-d1946-rtc.dtsi": "ec16b4a8f7f7494e8394ae01587227190db050dc",
+      "arch/arm/configs/orchard_applearmv7_defconfig": "f9179fc19dadd1680908525257a262e089b697a6",
+      "arch/arm/boot/dts/apple/s5l8942x-p105.dts": "3296069dc3abf449ddca5768112b9a2944639c67",
+      "arch/arm/boot/dts/apple/Makefile": "1dc716d5bf098f8f3b0ea493789aa8913efbc636"
+    },
+    "comparisons": [
+      {
+        "source": "v0.4.6",
+        "revision": "1e8484f00e28fcfa5dd9f6a452d869b1724a0722",
+        "files": {
+          "arch/arm/boot/dts/apple/s5l8942x-k93a.dts": "aee0d7dcbe340e8b95521bac510dabd2b353f340",
+          "arch/arm/boot/dts/apple/s5l8942x.dtsi": "0483131a2a9523a94c788e571409240a29bdec3f",
+          "arch/arm/boot/dts/apple/apple-d1946-rtc.dtsi": "ec16b4a8f7f7494e8394ae01587227190db050dc",
+          "arch/arm/configs/orchard_applearmv7_defconfig": "de1492ed86c6a2daf95940a701bd9f43dfe39564",
+          "arch/arm/boot/dts/apple/s5l8942x-p105.dts": "3296069dc3abf449ddca5768112b9a2944639c67",
+          "arch/arm/boot/dts/apple/Makefile": "1dc716d5bf098f8f3b0ea493789aa8913efbc636"
+        }
+      },
+      {
+        "source": "orchard/kernel/upstream.lock",
+        "revision": "16d52905a4358a96e1f07d8fab2729418379ee55",
+        "files": {
+          "arch/arm/boot/dts/apple/s5l8942x-k93a.dts": "aee0d7dcbe340e8b95521bac510dabd2b353f340",
+          "arch/arm/boot/dts/apple/s5l8942x.dtsi": "0483131a2a9523a94c788e571409240a29bdec3f",
+          "arch/arm/boot/dts/apple/apple-d1946-rtc.dtsi": "ec16b4a8f7f7494e8394ae01587227190db050dc",
+          "arch/arm/configs/orchard_applearmv7_defconfig": "3dbfb0a84c094a02a67982ebe2135161aec9e475",
+          "arch/arm/boot/dts/apple/s5l8942x-p105.dts": "3296069dc3abf449ddca5768112b9a2944639c67",
+          "arch/arm/boot/dts/apple/Makefile": "1dc716d5bf098f8f3b0ea493789aa8913efbc636"
+        }
+      }
+    ]
+  },
+  "tools": {
+    "github": "OrchardLinux/tools",
+    "revision": "483d8562fbc8d4ed88f15bc8f47257e708bd3952",
+    "files": {
+      "crates/flow/src/rules.rs": "a4222768e62bda01446ba4fc8a6afb9170dccbcd"
+    }
+  }
+}

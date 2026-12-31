@@ -1,0 +1,37 @@
+{
+  "cases": {
+    "invalid_high_bit": {
+      "encoded_address": false,
+      "sequence_index": false
+    },
+    "missing_target": {
+      "encoded_address": false,
+      "sequence_index": false
+    },
+    "ordinary_B": {
+      "encoded_address": true,
+      "sequence_index": true
+    },
+    "page_out_of_bounds": {
+      "encoded_address": false,
+      "sequence_index": false
+    },
+    "rollover_to_A": {
+      "encoded_address": true,
+      "sequence_index": false
+    },
+    "table_newer_than_header": {
+      "encoded_address": false,
+      "sequence_index": false
+    },
+    "wrong_section": {
+      "encoded_address": false,
+      "sequence_index": false
+    }
+  },
+  "hardware_test": false,
+  "install": "blocked",
+  "scope": "pointer lookup only",
+  "source": "synthetic",
+  "unit_nand": "unverified"
+}
